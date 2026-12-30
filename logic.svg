@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 206" width="1080" height="206" role="img" aria-labelledby="t d">
+<title id="t">Rayan Haddad | Engineering portfolio</title>
+<desc id="d">A conceptual binary-coded decimal decoder maps 0101 to the digit 5 on a seven-segment display. Teal indicates active signals.</desc>
+
+<rect fill="#0b2338" width="1080" height="206" rx="14"/>
+<g font-family="Helvetica, Arial, sans-serif">
+ <text x="43" y="104" fill="#f6fcff" font-size="62" font-weight="bold" letter-spacing="-2">Rayan Haddad</text>
+ <text x="46" y="149" fill="#6ce2cf" font-size="20" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+</g>
+<g font-family="Courier, monospace" font-size="17" text-anchor="start" fill="#b7d6e3">
+<text x="591" y="66" fill="#6d899c">0</text><circle cx="621" cy="61" r="4" fill="#6d899c"/><path d="M621 61H685" stroke="#6d899c" stroke-width="2"/>
+<text x="591" y="92" fill="#6ce2cf">1</text><circle cx="621" cy="87" r="4" fill="#6ce2cf"/><path d="M621 87H685" stroke="#6ce2cf" stroke-width="2"/>
+<text x="591" y="118" fill="#6d899c">0</text><circle cx="621" cy="113" r="4" fill="#6d899c"/><path d="M621 113H685" stroke="#6d899c" stroke-width="2"/>
+<text x="591" y="144" fill="#6ce2cf">1</text><circle cx="621" cy="139" r="4" fill="#6ce2cf"/><path d="M621 139H685" stroke="#6ce2cf" stroke-width="2"/>
+<rect x="685" y="34" width="112" height="132" rx="7" fill="#0a1f33" stroke="#7c9cb1" stroke-width="1.5"/>
+<text x="724" y="94">BCD</text><text x="708" y="116" font-size="15">DECODER</text>
+<path d="M797 49H824l15 -7H904" fill="none" stroke="#76f8db" stroke-width="2"/><text x="917" y="46" fill="#76f8db" font-size="14">a</text><path d="M949 33H1009L1000 42H958Z" fill="#76f8db"/>
+<path d="M797 66H830l15 -7H904" fill="none" stroke="#35566a" stroke-width="2"/><text x="917" y="63" fill="#35566a" font-size="14">b</text><path d="M1011 36L1011 93L1002 88V45Z" fill="#35566a"/>
+<path d="M797 83H836l15 -4H904" fill="none" stroke="#76f8db" stroke-width="2"/><text x="917" y="83" fill="#76f8db" font-size="14">f</text><path d="M947 36L956 45V88L947 93Z" fill="#76f8db"/>
+<path d="M797 100H842l15 -3H904" fill="none" stroke="#76f8db" stroke-width="2"/><text x="917" y="101" fill="#76f8db" font-size="14">g</text><path d="M948 97L958 92H1000L1010 97L1000 102H958Z" fill="#76f8db"/>
+<path d="M797 117H848l15 2H904" fill="none" stroke="#35566a" stroke-width="2"/><text x="917" y="123" fill="#35566a" font-size="14">e</text><path d="M947 101L956 106V149L947 158Z" fill="#35566a"/>
+<path d="M797 134H854l15 2H904" fill="none" stroke="#76f8db" stroke-width="2"/><text x="917" y="140" fill="#76f8db" font-size="14">c</text><path d="M1011 101V158L1002 149V106Z" fill="#76f8db"/>
+<path d="M797 151H860l15 2H904" fill="none" stroke="#76f8db" stroke-width="2"/><text x="917" y="157" fill="#76f8db" font-size="14">d</text><path d="M949 161H1009L1000 152H958Z" fill="#76f8db"/>
+</g></svg>
